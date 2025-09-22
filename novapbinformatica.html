@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PB INFORMÁTICA - Manutenção de Computadores e Notebooks</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .service-card { transition: all 0.3s ease; }
+        .service-card:hover { transform: translateY(-5px); }
+        .floating { animation: floating 3s ease-in-out infinite; }
+        @keyframes floating {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        .fade-in { animation: fadeIn 0.6s ease-in; }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="gradient-bg text-white shadow-lg fixed w-full top-0 z-50">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                    <div class="bg-white p-2 rounded-lg">
+                        <svg width="32" height="32" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Chipset base -->
+                            <rect x="4" y="4" width="24" height="24" rx="2" fill="#1e40af" stroke="#3b82f6" stroke-width="1"/>
+                            <!-- Internal circuits -->
+                            <rect x="8" y="8" width="16" height="16" rx="1" fill="#3b82f6"/>
+                            <rect x="10" y="10" width="12" height="12" rx="1" fill="#60a5fa"/>
+                            <!-- Circuit lines -->
+                            <line x1="6" y1="12" x2="8" y2="12" stroke="white" stroke-width="1"/>
+                            <line x1="6" y1="16" x2="8" y2="16" stroke="white" stroke-width="1"/>
+                            <line x1="6" y1="20" x2="8" y2="20" stroke="white" stroke-width="1"/>
+                            <line x1="24" y1="12" x2="26" y2="12" stroke="white" stroke-width="1"/>
+                            <line x1="24" y1="16" x2="26" y2="16" stroke="white" stroke-width="1"/>
+                            <line x1="24" y1="20" x2="26" y2="20" stroke="white" stroke-width="1"/>
+                            <line x1="12" y1="6" x2="12" y2="8" stroke="white" stroke-width="1"/>
+                            <line x1="16" y1="6" x2="16" y2="8" stroke="white" stroke-width="1"/>
+                            <line x1="20" y1="6" x2="20" y2="8" stroke="white" stroke-width="1"/>
+                            <line x1="12" y1="24" x2="12" y2="26" stroke="white" stroke-width="1"/>
+                            <line x1="16" y1="24" x2="16" y2="26" stroke="white" stroke-width="1"/>
+                            <line x1="20" y1="24" x2="20" y2="26" stroke="white" stroke-width="1"/>
+                            <!-- Center dot -->
+                            <circle cx="16" cy="16" r="2" fill="white"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h1 class="text-2xl font-bold">PB INFORMÁTICA</h1>
+                        <p class="text-blue-100 text-sm">Especialistas em Tecnologia</p>
+                    </div>
+                </div>
+                <nav class="hidden md:flex space-x-6">
+                    <a href="#inicio" class="hover:text-blue-200 transition-colors">Início</a>
+                    <a href="#servicos" class="hover:text-blue-200 transition-colors">Serviços</a>
+                    <a href="#sobre" class="hover:text-blue-200 transition-colors">Sobre</a>
+                    <a href="#contato" class="hover:text-blue-200 transition-colors">Contato</a>
+                </nav>
+                <button class="md:hidden text-white" onclick="toggleMobileMenu()">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="hidden md:hidden mt-4 pb-4">
+                <nav class="flex flex-col space-y-2">
+                    <a href="#inicio" class="hover:text-blue-200 transition-colors py-2">Início</a>
+                    <a href="#servicos" class="hover:text-blue-200 transition-colors py-2">Serviços</a>
+                    <a href="#sobre" class="hover:text-blue-200 transition-colors py-2">Sobre</a>
+                    <a href="#contato" class="hover:text-blue-200 transition-colors py-2">Contato</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="gradient-bg text-white py-32 mt-20">
+        <div class="container mx-auto px-6 text-center">
+            <div class="floating mb-8">
+                <i class="fas fa-laptop text-6xl text-blue-200"></i>
+            </div>
+            <h2 class="text-5xl font-bold mb-6 fade-in">Manutenção Profissional de Computadores</h2>
+            <p class="text-xl mb-8 text-blue-100 max-w-2xl mx-auto fade-in">
+                Especialistas em reparo e manutenção de computadores e notebooks. 
+                Atendimento rápido, qualidade garantida e preços justos.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center fade-in">
+                <a href="#contato" class="bg-white text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-blue-50 transition-colors">
+                    <i class="fas fa-phone mr-2"></i>Entre em Contato
+                </a>
+                <a href="#servicos" class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition-colors">
+                    <i class="fas fa-tools mr-2"></i>Nossos Serviços
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicos" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Nossos Serviços</h2>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+                    Oferecemos soluções completas para todos os seus problemas de informática
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="service-card bg-white rounded-xl shadow-lg p-8 border border-gray-100">
+                    <div class="text-blue-600 text-4xl mb-4">
+                        <i class="fas fa-wrench"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3 text-gray-800">Manutenção Preventiva</h3>
+                    <p class="text-gray-600 mb-4">Limpeza interna, troca de pasta térmica, verificação de componentes e otimização do sistema.</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Limpeza completa</li>
+                        <li>• Verificação de hardware</li>
+                        <li>• Otimização do sistema</li>
+                    </ul>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="service-card bg-white rounded-xl shadow-lg p-8 border border-gray-100">
+                    <div class="text-blue-600 text-4xl mb-4">
+                        <i class="fas fa-laptop-medical"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3 text-gray-800">Reparo de Notebooks</h3>
+                    <p class="text-gray-600 mb-4">Conserto de telas, teclados, fontes, placas-mãe e todos os componentes de notebooks.</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Troca de telas</li>
+                        <li>• Reparo de teclados</li>
+                        <li>• Conserto de fontes</li>
+                    </ul>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="service-card bg-white rounded-xl shadow-lg p-8 border border-gray-100">
+                    <div class="text-blue-600 text-4xl mb-4">
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3 text-gray-800">Reparo de Desktops</h3>
+                    <p class="text-gray-600 mb-4">Diagnóstico e reparo de computadores desktop, upgrade de componentes e montagem.</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Diagnóstico completo</li>
+                        <li>• Upgrade de componentes</li>
+                        <li>• Montagem de PCs</li>
+                    </ul>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="service-card bg-white rounded-xl shadow-lg p-8 border border-gray-100">
+                    <div class="text-blue-600 text-4xl mb-4">
+                        <i class="fas fa-hdd"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3 text-gray-800">Recuperação de Dados</h3>
+                    <p class="text-gray-600 mb-4">Recuperação de arquivos perdidos, backup de dados e migração de sistemas.</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Recuperação de arquivos</li>
+                        <li>• Backup de dados</li>
+                        <li>• Migração de sistemas</li>
+                    </ul>
+                </div>
+
+                <!-- Service Card 5 -->
+                <div class="service-card bg-white rounded-xl shadow-lg p-8 border border-gray-100">
+                    <div class="text-blue-600 text-4xl mb-4">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3 text-gray-800">Remoção de Vírus</h3>
+                    <p class="text-gray-600 mb-4">Limpeza completa de malware, instalação de antivírus e proteção do sistema.</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Remoção de malware</li>
+                        <li>• Instalação de antivírus</li>
+                        <li>• Proteção do sistema</li>
+                    </ul>
+                </div>
+
+                <!-- Service Card 6 -->
+                <div class="service-card bg-white rounded-xl shadow-lg p-8 border border-gray-100">
+                    <div class="text-blue-600 text-4xl mb-4">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3 text-gray-800">Instalação de Software</h3>
+                    <p class="text-gray-600 mb-4">Instalação e configuração de sistemas operacionais, programas e drivers.</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Instalação de SO</li>
+                        <li>• Configuração de programas</li>
+                        <li>• Atualização de drivers</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold text-gray-800 mb-6">Sobre a PB Informática</h2>
+                    <p class="text-gray-600 text-lg mb-6">
+                        Com mais de 10 anos de experiência no mercado, a PB Informática é referência 
+                        em manutenção e reparo de computadores e notebooks na região.
+                    </p>
+                    <p class="text-gray-600 mb-8">
+                        Nossa equipe é formada por técnicos especializados e certificados, 
+                        sempre atualizados com as mais recentes tecnologias do mercado. 
+                        Oferecemos atendimento personalizado e soluções eficazes para cada necessidade.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-blue-600 mb-2">10+</div>
+                            <div class="text-gray-600">Anos de Experiência</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-blue-600 mb-2">1000+</div>
+                            <div class="text-gray-600">Clientes Atendidos</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-blue-600 mb-2">95%</div>
+                            <div class="text-gray-600">Taxa de Sucesso</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-blue-600 mb-2">24h</div>
+                            <div class="text-gray-600">Atendimento Rápido</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-gradient-to-br from-blue-500 to-purple-600 rounded-2xl p-8 text-white">
+                        <i class="fas fa-award text-6xl mb-6"></i>
+                        <h3 class="text-2xl font-bold mb-4">Qualidade Garantida</h3>
+                        <p class="text-blue-100 mb-6">
+                            Todos os nossos serviços possuem garantia e são realizados 
+                            com peças originais e de qualidade.
+                        </p>
+                        <div class="flex justify-center space-x-4">
+                            <i class="fas fa-check-circle text-2xl"></i>
+                            <i class="fas fa-tools text-2xl"></i>
+                            <i class="fas fa-thumbs-up text-2xl"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Entre em Contato</h2>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+                    Precisa de ajuda com seu computador? Entre em contato conosco e solicite um orçamento gratuito!
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-6">Informações de Contato</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center space-x-4">
+                            <div class="bg-blue-100 p-3 rounded-lg">
+                                <i class="fas fa-phone text-blue-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Telefone</h4>
+                                <p class="text-gray-600">(12) 98860-0897</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center space-x-4">
+                            <div class="bg-blue-100 p-3 rounded-lg">
+                                <i class="fas fa-envelope text-blue-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">E-mail</h4>
+                                <p class="text-gray-600">atendimento@pb-informatica.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center space-x-4">
+                            <div class="bg-blue-100 p-3 rounded-lg">
+                                <i class="fas fa-map-marker-alt text-blue-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Endereço</h4>
+                                <p class="text-gray-600">Rua Therezinha de Toledo, 33<br>Bosque dos Ypês - São José dos Campos, SP</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center space-x-4">
+                            <div class="bg-blue-100 p-3 rounded-lg">
+                                <i class="fas fa-clock text-blue-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Horário de Funcionamento</h4>
+                                <p class="text-gray-600">Segunda a Sexta: 8h às 22h<br>Sábado: 9h às 17h</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <h4 class="font-semibold text-gray-800 mb-4">Redes Sociais</h4>
+                        <div class="flex space-x-4">
+                            <a href="https://www.facebook.com/profile.php?id=" target="_blank" rel="noopener noreferrer" class="bg-blue-600 text-white p-3 rounded-lg hover:bg-blue-700 transition-colors">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="https://www.instagram.com/paulobarbosa.informatica.sjc" target="_blank" rel="noopener noreferrer" class="bg-blue-400 text-white p-3 rounded-lg hover:bg-blue-500 transition-colors">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://wa.me/5512988600897" target="_blank" rel="noopener noreferrer" class="bg-green-600 text-white p-3 rounded-lg hover:bg-green-700 transition-colors">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div>
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-6">Solicite um Orçamento</h3>
+                    
+                    <form id="contactForm" class="space-y-6">
+                        <div>
+                            <label for="nome" class="block text-sm font-medium text-gray-700 mb-2">Nome Completo</label>
+                            <input type="text" id="nome" name="nome" required 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                        </div>
+                        
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-2">E-mail</label>
+                            <input type="email" id="email" name="email" required 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                        </div>
+                        
+                        <div>
+                            <label for="telefone" class="block text-sm font-medium text-gray-700 mb-2">Telefone</label>
+                            <input type="tel" id="telefone" name="telefone" required 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                        </div>
+                        
+                        <div>
+                            <label for="servico" class="block text-sm font-medium text-gray-700 mb-2">Tipo de Serviço</label>
+                            <select id="servico" name="servico" required 
+                                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                                <option value="">Selecione um serviço</option>
+                                <option value="manutencao">Manutenção Preventiva</option>
+                                <option value="reparo-notebook">Reparo de Notebook</option>
+                                <option value="reparo-desktop">Reparo de Desktop</option>
+                                <option value="recuperacao-dados">Recuperação de Dados</option>
+                                <option value="remocao-virus">Remoção de Vírus</option>
+                                <option value="instalacao-software">Instalação de Software</option>
+                                <option value="outro">Outro</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label for="mensagem" class="block text-sm font-medium text-gray-700 mb-2">Descreva o Problema</label>
+                            <textarea id="mensagem" name="mensagem" rows="4" required 
+                                      class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                                      placeholder="Descreva detalhadamente o problema ou serviço desejado..."></textarea>
+                        </div>
+                        
+                        <button type="submit" 
+                                class="w-full bg-blue-600 text-white py-3 px-6 rounded-lg font-semibold hover:bg-blue-700 transition-colors">
+                            <i class="fas fa-paper-plane mr-2"></i>Enviar Solicitação
+                        </button>
+                    </form>
+                    
+                    <div id="formMessage" class="hidden mt-4 p-4 rounded-lg"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="gradient-bg text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="bg-white p-2 rounded-lg">
+                            <svg width="24" height="24" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="4" y="4" width="24" height="24" rx="2" fill="#1e40af" stroke="#3b82f6" stroke-width="1"/>
+                                <rect x="8" y="8" width="16" height="16" rx="1" fill="#3b82f6"/>
+                                <rect x="10" y="10" width="12" height="12" rx="1" fill="#60a5fa"/>
+                                <circle cx="16" cy="16" r="2" fill="white"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold">PB INFORMÁTICA</h3>
+                            <p class="text-blue-100 text-sm">Especialistas em Tecnologia</p>
+                        </div>
+                    </div>
+                    <p class="text-blue-100 mb-4">
+                        Sua solução completa em manutenção e reparo de computadores e notebooks.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Serviços</h4>
+                    <ul class="space-y-2 text-blue-100">
+                        <li>• Manutenção Preventiva</li>
+                        <li>• Reparo de Notebooks</li>
+                        <li>• Reparo de Desktops</li>
+                        <li>• Recuperação de Dados</li>
+                        <li>• Remoção de Vírus</li>
+                        <li>• Instalação de Software</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contato</h4>
+                    <div class="space-y-2 text-blue-100">
+                        <p><i class="fas fa-phone mr-2"></i>(12) 98860-0897</p>
+                        <p><i class="fas fa-envelope mr-2"></i>atendimento@pb-informatica.com</p>
+                        <p><i class="fas fa-map-marker-alt mr-2"></i>Rua Therezinha de Toledo, 33</p>
+                        <p class="ml-6">Bosque dos Ypês - São José dos Campos, SP</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-blue-400 mt-8 pt-8 text-center text-blue-100">
+                <p>&copy; 2024 PB Informática. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const mobileMenu = document.getElementById('mobileMenu');
+            mobileMenu.classList.toggle('hidden');
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+                // Close mobile menu if open
+                document.getElementById('mobileMenu').classList.add('hidden');
+            });
+        });
+
+        // Contact form handling
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formMessage = document.getElementById('formMessage');
+            const formData = new FormData(this);
+            
+            // Create email body
+            const nome = formData.get('nome');
+            const email = formData.get('email');
+            const telefone = formData.get('telefone');
+            const servico = formData.get('servico');
+            const mensagem = formData.get('mensagem');
+            
+            const emailBody = `Nome: ${nome}%0D%0AE-mail: ${email}%0D%0ATelefone: ${telefone}%0D%0AServiço: ${servico}%0D%0AMensagem: ${mensagem}`;
+            const emailSubject = 'Solicitação de Orçamento - PB Informática';
+            
+            // Open email client
+            window.open(`mailto:atendimento@pb-informatica.com?subject=${emailSubject}&body=${emailBody}`, '_blank');
+            
+            // Show success message
+            formMessage.className = 'mt-4 p-4 rounded-lg bg-green-100 border border-green-300 text-green-700';
+            formMessage.innerHTML = '<i class="fas fa-check-circle mr-2"></i>Obrigado! Seu cliente de e-mail foi aberto para enviar a solicitação. Entraremos em contato em breve.';
+            formMessage.classList.remove('hidden');
+            
+            // Reset form
+            this.reset();
+            
+            // Hide message after 5 seconds
+            setTimeout(() => {
+                formMessage.classList.add('hidden');
+            }, 5000);
+        });
+
+        // Add scroll effect to header
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.classList.add('bg-opacity-95');
+            } else {
+                header.classList.remove('bg-opacity-95');
+            }
+        });
+
+        // Animate elements on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, observerOptions);
+
+        // Observe service cards
+        document.querySelectorAll('.service-card').forEach(card => {
+            observer.observe(card);
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'98326e1530bdfbee',t:'MTc1ODU1MDY5MC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
